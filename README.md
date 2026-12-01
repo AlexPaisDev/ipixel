@@ -8,6 +8,7 @@ Design pixel art, build GIF animations, convert photos and send scrolling text t
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)
+[![Download](https://img.shields.io/github/v/release/AlexPaisDev/ipixel?label=download&logo=github)](https://github.com/AlexPaisDev/ipixel/releases/latest)
 ![Bluetooth LE](https://img.shields.io/badge/Bluetooth-LE-0082FC?logo=bluetooth&logoColor=white)
 ![Single file](https://img.shields.io/badge/single%20file-no%20build%20step-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
@@ -107,10 +108,17 @@ iPixel Color LED strips officially work with **only a phone app**. There's no of
 ### Requirements
 - A **64×16 iPixel Color** LED strip
 - A PC with **Bluetooth LE** (built-in or a USB dongle)
-- **Python 3.10+**
-- Tested on **Windows**. It uses [`bleak`](https://github.com/hbldh/bleak), which also supports macOS and Linux, so it may work there too.
+- Tested on **Windows**. It uses [`bleak`](https://github.com/hbldh/bleak), which also supports macOS and Linux, so running from source may work there too.
 
-### Install
+### Option A: download the Windows app (no Python needed)
+
+1. Download **`iPixelAdvance.exe`** from the [latest release](https://github.com/AlexPaisDev/ipixel/releases/latest).
+2. Put it in its own folder (your saved designs go in an `ipixel_library` folder next to it) and double-click it.
+3. A console window opens and your browser opens the app. Close the console window to quit.
+
+> Windows SmartScreen may warn about an unrecognized app because the `.exe` isn't code-signed. Click **More info → Run anyway**, or run from source instead.
+
+### Option B: run from source (Python 3.10+)
 
 ```bash
 git clone https://github.com/AlexPaisDev/ipixel.git
@@ -118,11 +126,11 @@ cd ipixel
 pip install -r requirements.txt
 ```
 
-### Run
-
 ```bash
 python ipixel_studio.py
 ```
+
+### First connection
 
 Your browser opens at **http://localhost:8765**. Then:
 

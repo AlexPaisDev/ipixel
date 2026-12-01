@@ -17,6 +17,7 @@ import io
 import json
 import os
 import re
+import sys
 import tempfile
 import threading
 import time
@@ -33,7 +34,9 @@ W, H = 64, 16
 MAX_FRAMES = 60
 MAX_SRC = 1024  # source images are shrunk to this size once, on load, for speed
 TMP = tempfile.gettempdir()
-LIB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ipixel_library")
+# In a bundled .exe, __file__ is a temp folder that is deleted on exit, so keep designs next to the .exe
+APP_DIR = os.path.dirname(sys.executable if getattr(sys, "frozen", False) else os.path.abspath(__file__))
+LIB = os.path.join(APP_DIR, "ipixel_library")
 lock = threading.Lock()      # serializes Bluetooth actions
 fs_lock = threading.Lock()   # serializes library file writes
 state = {"client": None, "addr": None}
