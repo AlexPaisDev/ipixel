@@ -12,6 +12,10 @@ Design pixel art, build GIF animations, convert photos and send scrolling text t
 ![Single file](https://img.shields.io/badge/single%20file-no%20build%20step-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
 
+<br><br>
+
+<img src="docs/media/home.png" alt="iPixel Advance home screen: a retro handheld console with the app menu, device panel and Pip the mascot" width="860">
+
 </div>
 
 ---
@@ -29,15 +33,22 @@ iPixel Color LED strips officially work with **only a phone app**. There's no of
 ## ✨ Features
 
 ### 🖼️ Photo and GIF converter
+
+<p align="center"><img src="docs/media/photo.gif" alt="Converter demo: switching fit modes, zooming and dragging the image, then reducing colors with dithering on the round-LED preview" width="760"></p>
+
 - Load **any image or animated GIF** (PNG, JPG, GIF, WebP and more) and convert it to the strip's 64×16 resolution.
 - **Live LED preview** with round pixels, so you see what the strip will show.
-- **Zoom and pan**: scroll over the preview to zoom, drag it to frame the part you want.
+- **Zoom and pan**: scroll over the preview to zoom, drag it to frame the part you want, or use the sliders.
+- **Image adjustments**: brightness, contrast, saturation, gamma and sharpness sliders.
 - **Fit modes**: *Whole image*, *Fill strip (crop)* or *Stretch*.
 - **Scaling**: *Smooth* for photos, *Pixelated* for pixel art.
 - **Color reduction**: full color or a 64, 32, 16 or 8-color palette, with optional **dithering**.
 - Send it to the strip, save it to the library, or load it into the pixel editor to touch it up.
 
 ### ✏️ Pixel editor and animation maker
+
+<p align="center"><img src="docs/media/draw.gif" alt="Pixel editor demo: drawing a smiley with the pen and fill tools, duplicating the frame, making it wink and playing the animation" width="760"></p>
+
 - Draw at full 64×16 resolution with **Pen, Eraser, Fill (bucket) and Color picker** tools.
 - Color picker plus a quick palette.
 - **Frame-by-frame animation**: add blank frames, duplicate, delete and reorder frames.
@@ -45,10 +56,25 @@ iPixel Color LED strips officially work with **only a phone app**. There's no of
 - Send **only the current frame** or the **whole animation**.
 
 ### 🔤 Scrolling text
+
+<p align="center"><img src="docs/media/text.png" alt="Scrolling text tab with message, color, animation mode and speed controls" width="560"></p>
+
 - Type any message and pick its **color**.
 - Choose from **8 animation modes** (static, scroll left and more) and set the **speed** (1 to 100).
 
 ### 💾 Design library
+
+<table>
+<tr>
+<td><img src="docs/media/saves.png" alt="Saved designs tab with thumbnail cards for images, animations and text"></td>
+<td><img src="docs/media/now_showing.png" alt="Now Showing panel previewing the last design sent to the strip"></td>
+</tr>
+<tr>
+<td align="center"><i>Saved designs</i></td>
+<td align="center"><i>Now Showing</i></td>
+</tr>
+</table>
+
 - Save anything (photos, drawings, animations, text) to a local `ipixel_library/` folder as plain JSON.
 - Browse your saves as **thumbnails**, then **send, rename or delete** them.
 - **Now Showing** remembers the last thing you sent, even after a restart, so you can **resend**, **edit** or **save** it in one click.
@@ -58,6 +84,18 @@ iPixel Color LED strips officially work with **only a phone app**. There's no of
 - Keeps one connection open and lets you **disconnect** with one button.
 
 ### 🕹️ Retro console interface
+
+<table>
+<tr>
+<td><img src="docs/media/intro.gif" alt="Boot intro: logo, PRESS START title screen, NOW LOADING bar and transition into the app"></td>
+<td><img src="docs/media/themes.gif" alt="Cycling through the 8 console color themes in the settings screen"></td>
+</tr>
+<tr>
+<td align="center"><i>Boot intro</i></td>
+<td align="center"><i>8 themes</i></td>
+</tr>
+</table>
+
 - The whole app looks like a **handheld game console**, with a D-pad, A/B buttons, L/R shoulders, START and SELECT.
 - **8 color themes**: Indigo, Emerald, Phantom, Classic (the original green-screen look), Glacier, Sakura, TV Gold and Atomic.
 - **Chiptune sound effects**, made live with the Web Audio API.
