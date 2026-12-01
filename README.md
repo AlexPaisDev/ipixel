@@ -10,6 +10,7 @@ Design pixel art, build GIF animations, convert photos and send scrolling text t
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)
 ![Bluetooth LE](https://img.shields.io/badge/Bluetooth-LE-0082FC?logo=bluetooth&logoColor=white)
 ![Single file](https://img.shields.io/badge/single%20file-no%20build%20step-brightgreen)
+![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
 
 </div>
 
@@ -145,3 +146,7 @@ Issues and pull requests are welcome, especially:
 ## ⚠️ Disclaimer
 
 This is an independent community project. It isn't affiliated with or endorsed by the makers of iPixel Color devices or their app.
+
+## 📄 License
+
+[MIT](LICENSE). Free to use, modify and share.
