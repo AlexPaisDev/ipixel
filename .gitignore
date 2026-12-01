@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data (not part of the source)
+ipixel_library/
+CustomGifs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
